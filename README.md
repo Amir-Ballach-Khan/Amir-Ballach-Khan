@@ -6,7 +6,6 @@
 <a href="https://www.linkedin.com/in/amir-ballach-khan-b93108244/"><img src="assets/button-linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amirballach939@gmail.com"><img src="assets/button-email.svg" height="42" alt="Email"></a>
 
-Email: [amirballach939@gmail.com](mailto:amirballach939@gmail.com)
 
 ### Contributions
 
